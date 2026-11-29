@@ -1,4 +1,4 @@
-// Tumbleworks — the world state.
+// TumbleYard — the world state.
 // One job: hold the parts, the mode, the effects and the clock; step them.
 (function () {
   'use strict';

@@ -1,4 +1,4 @@
-// Tumbleworks — synthesised sound.
+// TumbleYard — synthesised sound.
 // One job: every sound effect, made with Web Audio, no audio files.
 (function () {
   'use strict';

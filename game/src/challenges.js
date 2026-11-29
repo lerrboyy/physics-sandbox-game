@@ -1,4 +1,4 @@
-// Tumbleworks — the six challenges.
+// TumbleYard — the six challenges.
 // One job: setup each challenge's scene, watch its win/lose condition live,
 // and award stars. Each challenge keeps its own runtime in ws.challenge.
 (function () {

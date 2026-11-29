@@ -1,4 +1,4 @@
-// Tumbleworks — the hand-in program for make.fun.
+// TumbleYard — the hand-in program for make.fun.
 // Copies game/ and screenshots/ from this repository into the output
 // directory and writes dossier.json with buildDossier from the kit library.
 // The output directory itself is never removed (it is a mount point for
@@ -40,4 +40,4 @@ writeFileSync(join(outDir, 'dossier.json'), dossier);
 
 const gameFiles = readdirSync(join(outDir, 'game'), { recursive: true }).length;
 const shotFiles = readdirSync(join(outDir, 'screenshots')).length;
-console.log(`Tumbleworks handed in: ${gameFiles} game entries, ${shotFiles} screenshots, dossier ${dossier.length} bytes -> ${outDir}`);
+console.log(`TumbleYard handed in: ${gameFiles} game entries, ${shotFiles} screenshots, dossier ${dossier.length} bytes -> ${outDir}`);

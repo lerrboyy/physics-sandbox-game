@@ -1,4 +1,4 @@
-# Tumbleworks — dusk yard physics sandbox
+# TumbleYard — dusk yard physics sandbox
 
 [![competition](https://make.fun/badge/best-physics-sandbox-game-20261129-0300.svg)](https://make.fun/bounty/best-physics-sandbox-game-20261129-0300)
 [![rank](https://make.fun/badge/best-physics-sandbox-game-20261129-0300/lerrboyy/physics-sandbox-game/rank.svg)](https://make.fun/bounty/best-physics-sandbox-game-20261129-0300)

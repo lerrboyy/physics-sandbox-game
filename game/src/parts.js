@@ -1,4 +1,4 @@
-// Tumbleworks — part factories.
+// TumbleYard — part factories.
 // One job: turn a tool action into points + constraints. Each part knows
 // how to describe itself for rendering (type, points, constraints, seed).
 (function () {

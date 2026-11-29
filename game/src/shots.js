@@ -1,4 +1,4 @@
-// Tumbleworks — staged screenshot scenes.
+// TumbleYard — staged screenshot scenes.
 // One job: build a deterministic scene per ?shot=N, step it, and freeze it
 // so a screenshot is a real render of the game's own code.
 (function () {

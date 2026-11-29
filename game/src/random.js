@@ -1,4 +1,4 @@
-// Tumbleworks — small seeded random generator.
+// TumbleYard — small seeded random generator.
 // One job: deterministic numbers so staged screenshot scenes replay identically.
 (function () {
   'use strict';

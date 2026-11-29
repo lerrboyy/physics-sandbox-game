@@ -1,4 +1,4 @@
-// Tumbleworks — boot + fixed-timestep loop.
+// TumbleYard — boot + fixed-timestep loop.
 // One job: wire input, world, render and audio together and run the loop.
 (function () {
   'use strict';
@@ -29,7 +29,7 @@
         ws.shotDrag || null,
         { sx: 560, sy: 560, wx: 560, wy: 560 - window.TW_RENDER.TOP_BAR, inPlay: true },
         1.5);
-      document.title = 'Tumbleworks — shot ' + shot;
+      document.title = 'TumbleYard — shot ' + shot;
       window.__shotReady = true;
       window.__tw = { ws: ws, input: input, ui: ui };
       return;

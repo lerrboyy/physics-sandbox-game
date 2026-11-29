@@ -1,4 +1,4 @@
-// Tumbleworks — mouse + keyboard input.
+// TumbleYard — mouse + keyboard input.
 // One job: turn clicks, drags and keys into tool actions on the world.
 (function () {
   'use strict';

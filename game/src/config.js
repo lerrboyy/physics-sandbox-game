@@ -1,4 +1,4 @@
-// Tumbleworks — world size, palette, tools, challenges and tuning.
+// TumbleYard — world size, palette, tools, challenges and tuning.
 // One job: every number the rest of the game reads, in one place.
 (function () {
   'use strict';

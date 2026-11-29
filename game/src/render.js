@@ -1,4 +1,4 @@
-// Tumbleworks — all drawing.
+// TumbleYard — all drawing.
 // One job: sky, yard, materials, stress, effects, ghost preview and HUD.
 // Everything is drawn in code on one canvas; no image assets.
 (function () {
@@ -414,7 +414,7 @@
     ctx.fillStyle = CFG.UI_ACCENT;
     ctx.font = 'bold 20px sans-serif';
     ctx.textAlign = 'left';
-    ctx.fillText('TUMBLEWORKS', 14, 29);
+    ctx.fillText('TUMBLEYARD', 14, 29);
     ctx.fillStyle = CFG.UI_DIM;
     ctx.font = '11px sans-serif';
     ctx.fillText('dusk yard physics', 178, 29);

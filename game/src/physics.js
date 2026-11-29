@@ -1,4 +1,4 @@
-// Tumbleworks — verlet physics engine.
+// TumbleYard — verlet physics engine.
 // One job: points, constraints, collisions and the solver. No game logic here.
 (function () {
   'use strict';
